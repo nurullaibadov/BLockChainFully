@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<RootNamespace>Blockchain.Domain</RootNamespace>
+		<AssemblyName>BlockchainApi.Domain</AssemblyName>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!--
+      IdentityUser<Guid> için Microsoft.AspNetCore.Identity.Core kullanıyoruz.
+      "Microsoft.AspNetCore.Identity" 2.x değil — o ASP.NET Core 2.x içindi.
+      Net8'de doğru paket budur.
+    -->
+		<PackageReference Include="Microsoft.AspNet.Identity.EntityFramework" Version="2.2.4" />
+		<PackageReference Include="Microsoft.AspNetCore.Identity" Version="2.3.9" />
+		<PackageReference Include="Microsoft.Extensions.Identity.Core" Version="8.0.0" />
+	</ItemGroup>
+</Project>
